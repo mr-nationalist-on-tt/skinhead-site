@@ -208,7 +208,17 @@
   <input type="submit" value="Submit Post">
 
 </form>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
+<script>
+  const SUPABASE_URL = "https://supabase.com/dashboard/project/viixvldvpirhrnybbmbb/settings/api-keys";
+  const SUPABASE_KEY = "sb_publishable_KpDRYAv1XMtIFUNfE1K8rQ_ZB-CfoYQ";
+
+  const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+  );
+</script>
 </body>
 </html>
 
